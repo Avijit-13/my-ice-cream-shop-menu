@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Ice Cream Shop Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+  
+    h1 + p {
+      color: purple;
+      font-style: italic;
+    }
+
+    .shop-description::first-letter {
+      font-size: 32px;
+      color: red;
+      font-weight: bold;
+    }
+
+    .menu-box {
+      border: 1px solid #ccc;
+      padding: 15px;
+      width: 300px;
+    }
+
+   
+    ul > li {
+      padding: 5px;
+    }
+
+     ul > li:nth-child(3) {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+   
+    ul > li:hover {
+      background-color: pink;
+    }
+
+    button:hover {
+      background-color: orange;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Sweet Scoops Ice Cream</h1>
+  <p>Welcome to our ice cream shop!</p>
+
+  <p class="shop-description">We make fresh, homemade ice cream every day.</p>
+
+  <div class="menu-box">
+    <h2>Flavours</h2>
+    <ul>
+      <li>Vanilla</li>
+      <li>Chocolate</li>
+      <li>Strawberry (Today's Special)</li>
+      <li>Mint</li>
+    </ul>
+    <button>Order Now</button>
+  </div>
+
+</body>
+</html>
